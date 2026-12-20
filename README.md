@@ -1,8 +1,10 @@
 # 电量一览 · PowerPanel
 
+[English](#english) · 界面和通知跟随系统语言，支持简体中文与英文。
+
 在 Mac 菜单栏查看鼠标、键盘和耳机的电量，电量低时收到通知。
 
-**[下载 1.3.1 安装包](https://github.com/daiziqiao537-netizen/PowerPanel/releases/download/v1.3.1/PowerPanel-1.3.1-Mac.dmg)** · [所有版本](https://github.com/daiziqiao537-netizen/PowerPanel/releases)
+**[下载 1.4 安装包](https://github.com/daiziqiao537-netizen/PowerPanel/releases/download/v1.4/PowerPanel-1.4-Mac.dmg)** · [所有版本](https://github.com/daiziqiao537-netizen/PowerPanel/releases)
 
 支持 macOS 13 及以上版本，兼容 Apple 芯片和 Intel Mac。
 
@@ -29,9 +31,23 @@
 在安装包所在目录运行以下命令，将结果与下方的 SHA-256 对照。
 
 ```sh
-shasum -a 256 PowerPanel-1.3.1-Mac.dmg
+shasum -a 256 PowerPanel-1.4-Mac.dmg
 ```
 
-7eb179929eca1bfd016a5ded1f57b74c77f3b92b935b2389b5fc60dbe6ead5bc
+750fbead1b7eee2a1ee33d7a109da4cf7d8cfe9dd6f25667a00767d4cb80c572
 
 此仓库仅发布安装包与使用说明。
+
+## English
+
+**[Download PowerPanel 1.4 for Mac](https://github.com/daiziqiao537-netizen/PowerPanel/releases/download/v1.4/PowerPanel-1.4-Mac.dmg)** · macOS 13 or later · Apple silicon and Intel
+
+Check your mouse, keyboard, and earbud batteries in the menu bar. PowerPanel refreshes every minute and highlights the lowest battery that isn’t charging. Green means charging. Red means the battery has reached your alert threshold, which defaults to 20%.
+
+Open the DMG, drag PowerPanel (电量一览) into Applications, and launch it. Allow notifications for low-battery alerts. The interface and alerts follow your Mac’s language settings (English or Simplified Chinese).
+
+Device support depends on what macOS reports. AirPods may show separate earbud levels or one combined reading. PowerPanel uses an undocumented power interface that may change with macOS updates.
+
+The app is locally signed and has not been notarized by Apple. Compare the SHA-256 checksum above before opening the installer. [Apple’s security guidance](https://support.apple.com/en-us/102445)
+
+This repository contains downloads and documentation only.
